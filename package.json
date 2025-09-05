@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "easymidi": "^3.1.0",
+    "fft-js": "^0.0.12",
+    "firmata": "^2.3.0",
+    "johnny-five": "^2.1.0",
+    "node-microphone": "^0.1.6",
+    "node-pixel": "^0.11.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^10.2.0"
+  },
+  "name": "midi",
+  "version": "1.0.0",
+  "description": "firmata to midi virtual chanal",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "Guy",
+  "license": "ISC"
+}
